@@ -1,6 +1,6 @@
 # SOL//PULSE — Solana Ecosystem Report
 
-Generated: 2026-12-07T19:38:30.238986Z  
+Generated: 2026-12-08T18:31:04.657213Z  
 Data state: live
 
 ## Briefing
@@ -11,24 +11,24 @@ Solana is online with 1 unusual signal under watch.
 
 | Metric | Value |
 | --- | ---: |
-| TPS | 1,975.52 |
-| Non-vote TPS | 1,975.52 |
-| Median slot time | 211.27 ms |
+| TPS | 2,280.70 |
+| Non-vote TPS | 2,280.70 |
+| Median slot time | 212.77 ms |
 | Median transaction fee | 5,000 lamports |
 | Median priority fee | 0 micro-lamports / compute unit |
-| Block height | 456,716,768 |
-| Epoch | 1108 (12.02%) |
-| Active validators | 636 |
-| Delinquent validators | 38 (5.64%) |
+| Block height | 457,102,365 |
+| Epoch | 1109 (1.32%) |
+| Active validators | 635 |
+| Delinquent validators | 39 (5.79%) |
 
 ## Economy
 
 | Metric | Value |
 | --- | ---: |
-| SOL price | $59.50 (-3.60% 24h) |
-| Solana DeFi TVL | $4,170,931,064.00 |
-| DEX volume | $1,201,280,813.45 24h / $12,037,377,407.63 7d |
-| Stablecoin supply | $12,356,488,269.17 |
+| SOL price | $60.84 (0.19% 24h) |
+| Solana DeFi TVL | $4,119,391,970.00 |
+| DEX volume | $1,436,867,633.91 24h / $12,235,347,737.80 7d |
+| Stablecoin supply | $13,310,969,446.00 |
 
 ## Network activity and fees
 
@@ -40,11 +40,11 @@ Multi-provider median for 2026-08-30, calculated from 8 public providers surface
 | Fee payers | 2,078,143 |
 | Total transactions | 331,017,665 |
 | Non-vote failure rate | 39.92% |
-| Network fees | 6,614.98 SOL / $393,591.57 |
+| Network fees | 6,614.98 SOL / $402,455.65 |
 
 ## Signals
 
-- **WATCH — Validator delinquency elevated:** Observed validator delinquency is 5.6%.
+- **WATCH — Validator delinquency elevated:** Observed validator delinquency is 5.8%.
 
 ## Protocol roadmap
 

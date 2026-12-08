@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-07T19:38:30.238986Z",
+  "generatedAt": "2026-12-08T18:31:04.657213Z",
   "state": "live",
   "briefing": "Solana is online with 1 unusual signal under watch.",
   "network": {
-    "tps": 1975.5166666666667,
-    "slotTimeMs": 211.26760563380282,
-    "blockHeight": 456716768,
-    "epoch": 1108,
-    "epochProgress": 12.019675925925926,
-    "epochEtaSeconds": 80297.5352112676,
-    "activeValidators": 636,
-    "delinquentValidators": 38,
-    "delinquentPercent": 5.637982195845697,
-    "supplySol": 638892149.9161413,
+    "tps": 2280.7,
+    "slotTimeMs": 212.7659574468085,
+    "blockHeight": 457102365,
+    "epoch": 1109,
+    "epochProgress": 1.3162037037037035,
+    "epochEtaSeconds": 90705.10638297872,
+    "activeValidators": 635,
+    "delinquentValidators": 39,
+    "delinquentPercent": 5.786350148367952,
+    "supplySol": 638952791.3560004,
     "medianTransactionFeeLamports": 5000,
     "medianPriorityFeeMicroLamports": 0.0
   },
   "economy": {
-    "solPrice": 59.5,
-    "solPriceChange24h": -3.5974204926077404,
-    "tvl": 4170931064,
-    "tvlChange1d": 3.358150819394712,
-    "tvlChange7d": -10.058286417483384,
-    "tvlChange30d": -20.99005575260555,
-    "dexVolume24h": 1201280813.4500003,
-    "dexVolume7d": 12037377407.63,
-    "stablecoinSupply": 12356488269.17
+    "solPrice": 60.84,
+    "solPriceChange24h": 0.1885797686906757,
+    "tvl": 4119391970,
+    "tvlChange1d": -1.4853092276969884,
+    "tvlChange7d": -12.11234160086848,
+    "tvlChange30d": -21.310715468917767,
+    "dexVolume24h": 1436867633.91,
+    "dexVolume7d": 12235347737.8,
+    "stablecoinSupply": 13310969446
   },
   "activity": {
     "observedDate": "2026-08-30",
     "activeAddresses": 725539,
     "feePayers": 2078143,
     "networkFeesSol": 6614.984404558824,
-    "networkFeesUsd": 393591.57207125006,
+    "networkFeesUsd": 402455.6511733589,
     "totalTransactions": 331017665,
     "successfulNonVoteTransactions": 87991006,
     "failedNonVoteTransactions": 58461005,
@@ -93,75 +93,75 @@
   "performance": [
     {
       "label": "11m",
-      "tps": 1908.7166666666667,
-      "nonVoteTps": 1908.7166666666667,
-      "slotTimeMs": 212.7659574468085
+      "tps": 2418.6,
+      "nonVoteTps": 2418.6,
+      "slotTimeMs": 209.7902097902098
     },
     {
       "label": "10m",
-      "tps": 2190.5333333333333,
-      "nonVoteTps": 2190.5333333333333,
-      "slotTimeMs": 217.3913043478261
+      "tps": 2663.866666666667,
+      "nonVoteTps": 2663.866666666667,
+      "slotTimeMs": 214.28571428571428
     },
     {
       "label": "9m",
-      "tps": 2116.633333333333,
-      "nonVoteTps": 2116.633333333333,
-      "slotTimeMs": 215.82733812949638
+      "tps": 2696.633333333333,
+      "nonVoteTps": 2696.616666666667,
+      "slotTimeMs": 207.61245674740482
     },
     {
       "label": "8m",
-      "tps": 2266.25,
-      "nonVoteTps": 2266.25,
+      "tps": 2560.0833333333335,
+      "nonVoteTps": 2560.0666666666666,
       "slotTimeMs": 215.05376344086022
     },
     {
       "label": "7m",
-      "tps": 1949.2833333333333,
-      "nonVoteTps": 1949.2833333333333,
+      "tps": 2183.5,
+      "nonVoteTps": 2183.483333333333,
       "slotTimeMs": 212.01413427561837
     },
     {
       "label": "6m",
-      "tps": 1804.2833333333333,
-      "nonVoteTps": 1804.2833333333333,
-      "slotTimeMs": 209.7902097902098
+      "tps": 2005.2333333333333,
+      "nonVoteTps": 2005.2333333333333,
+      "slotTimeMs": 214.28571428571428
     },
     {
       "label": "5m",
-      "tps": 2037.95,
-      "nonVoteTps": 2037.95,
-      "slotTimeMs": 212.7659574468085
+      "tps": 2166.9333333333334,
+      "nonVoteTps": 2166.9333333333334,
+      "slotTimeMs": 212.01413427561837
     },
     {
       "label": "4m",
-      "tps": 1644.3,
-      "nonVoteTps": 1644.3,
-      "slotTimeMs": 216.60649819494586
+      "tps": 1912.0333333333333,
+      "nonVoteTps": 1912.0333333333333,
+      "slotTimeMs": 214.28571428571428
     },
     {
       "label": "3m",
-      "tps": 2006.2666666666667,
-      "nonVoteTps": 2006.2666666666667,
+      "tps": 2099.75,
+      "nonVoteTps": 2099.75,
       "slotTimeMs": 212.7659574468085
     },
     {
       "label": "2m",
-      "tps": 2072.25,
-      "nonVoteTps": 2072.233333333333,
-      "slotTimeMs": 209.7902097902098
+      "tps": 1922.6666666666667,
+      "nonVoteTps": 1922.6666666666667,
+      "slotTimeMs": 213.52313167259788
     },
     {
       "label": "1m",
-      "tps": 1865.9166666666667,
-      "nonVoteTps": 1865.9166666666667,
-      "slotTimeMs": 214.28571428571428
+      "tps": 2280.5,
+      "nonVoteTps": 2280.5,
+      "slotTimeMs": 212.01413427561837
     },
     {
       "label": "now",
-      "tps": 1975.5166666666667,
-      "nonVoteTps": 1975.5166666666667,
-      "slotTimeMs": 211.26760563380282
+      "tps": 2280.7,
+      "nonVoteTps": 2280.7,
+      "slotTimeMs": 212.7659574468085
     }
   ],
   "activityHistory": [
@@ -216,10 +216,6 @@
     }
   ],
   "tvlHistory": [
-    {
-      "date": "2026-11-07",
-      "tvl": 5278995073
-    },
     {
       "date": "2026-11-08",
       "tvl": 5235010071
@@ -338,7 +334,11 @@
     },
     {
       "date": "2026-12-07",
-      "tvl": 4170931064
+      "tvl": 4181500178
+    },
+    {
+      "date": "2026-12-08",
+      "tvl": 4119391970
     }
   ],
   "validators": [
@@ -396,10 +396,16 @@
     {
       "severity": "watch",
       "title": "Validator delinquency elevated",
-      "detail": "Observed validator delinquency is 5.6%."
+      "detail": "Observed validator delinquency is 5.8%."
     }
   ],
   "releases": [
+    {
+      "title": "Release v5.0.0-alpha.2",
+      "tag": "v5.0.0-alpha.2",
+      "publishedAt": "2026-12-08T14:53:34Z",
+      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
+    },
     {
       "title": "Release v4.5.0-rc.1",
       "tag": "v4.5.0-rc.1",
@@ -417,12 +423,6 @@
       "tag": "v4.5.0-rc.0",
       "publishedAt": "2026-11-25T19:04:00Z",
       "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0"
-    },
-    {
-      "title": "Release v5.0.0-alpha.1",
-      "tag": "v5.0.0-alpha.1",
-      "publishedAt": "2026-11-19T20:57:32Z",
-      "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.1"
     }
   ],
   "developments": [
