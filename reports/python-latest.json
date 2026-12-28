@@ -1,38 +1,38 @@
 {
-  "generatedAt": "2026-12-27T13:21:32.868477Z",
+  "generatedAt": "2026-12-28T16:43:19.462728Z",
   "state": "live",
   "briefing": "Solana is online with 1 unusual signal under watch.",
   "network": {
-    "tps": 1460.4666666666667,
-    "slotTimeMs": 223.88059701492537,
-    "blockHeight": 464610982,
-    "epoch": 1126,
-    "epochProgress": 41.59444444444445,
-    "epochEtaSeconds": 56487.76119402985,
-    "activeValidators": 638,
-    "delinquentValidators": 53,
-    "delinquentPercent": 7.670043415340087,
-    "supplySol": 639977972.8496429,
+    "tps": 2414.1,
+    "slotTimeMs": 213.52313167259788,
+    "blockHeight": 465066018,
+    "epoch": 1127,
+    "epochProgress": 46.972685185185185,
+    "epochEtaSeconds": 48913.45195729538,
+    "activeValidators": 639,
+    "delinquentValidators": 54,
+    "delinquentPercent": 7.792207792207792,
+    "supplySol": 640038034.0995234,
     "medianTransactionFeeLamports": 5000,
     "medianPriorityFeeMicroLamports": 0.0
   },
   "economy": {
-    "solPrice": 60.49,
-    "solPriceChange24h": 0.48174763339509086,
-    "tvl": 4077841165,
-    "tvlChange1d": -0.6981329776192493,
-    "tvlChange7d": 0.32505348390414834,
-    "tvlChange30d": -12.770936001547506,
-    "dexVolume24h": 908110209.4,
-    "dexVolume7d": 8077772538.240001,
-    "stablecoinSupply": 12731695681.72
+    "solPrice": 58.7,
+    "solPriceChange24h": -3.097349373296764,
+    "tvl": 4022226802,
+    "tvlChange1d": -0.7123328465049524,
+    "tvlChange7d": -0.03109585834917926,
+    "tvlChange30d": -13.700964951716637,
+    "dexVolume24h": 806949254.2300001,
+    "dexVolume7d": 8024169623.940001,
+    "stablecoinSupply": 12625838724.51
   },
   "activity": {
     "observedDate": "2026-08-30",
     "activeAddresses": 725539,
     "feePayers": 2078143,
     "networkFeesSol": 6614.984404558824,
-    "networkFeesUsd": 400140.40663176327,
+    "networkFeesUsd": 388299.584547603,
     "totalTransactions": 331017665,
     "successfulNonVoteTransactions": 87991006,
     "failedNonVoteTransactions": 58461005,
@@ -93,75 +93,75 @@
   "performance": [
     {
       "label": "11m",
-      "tps": 1626.7,
-      "nonVoteTps": 1626.7,
-      "slotTimeMs": 217.3913043478261
-    },
-    {
-      "label": "10m",
-      "tps": 1329.9,
-      "nonVoteTps": 1329.9,
-      "slotTimeMs": 212.01413427561837
-    },
-    {
-      "label": "9m",
-      "tps": 1408.2833333333333,
-      "nonVoteTps": 1408.2833333333333,
-      "slotTimeMs": 210.52631578947367
-    },
-    {
-      "label": "8m",
-      "tps": 1335.2,
-      "nonVoteTps": 1335.2,
+      "tps": 2251.116666666667,
+      "nonVoteTps": 2251.116666666667,
       "slotTimeMs": 215.05376344086022
     },
     {
-      "label": "7m",
-      "tps": 1387.45,
-      "nonVoteTps": 1387.45,
+      "label": "10m",
+      "tps": 2399.4,
+      "nonVoteTps": 2399.4,
+      "slotTimeMs": 220.58823529411765
+    },
+    {
+      "label": "9m",
+      "tps": 2651.1,
+      "nonVoteTps": 2651.1,
+      "slotTimeMs": 209.7902097902098
+    },
+    {
+      "label": "8m",
+      "tps": 2343.016666666667,
+      "nonVoteTps": 2343.016666666667,
       "slotTimeMs": 216.60649819494586
     },
     {
-      "label": "6m",
-      "tps": 1412.55,
-      "nonVoteTps": 1412.55,
-      "slotTimeMs": 215.82733812949638
-    },
-    {
-      "label": "5m",
-      "tps": 1613.5333333333333,
-      "nonVoteTps": 1613.5333333333333,
-      "slotTimeMs": 218.97810218978103
-    },
-    {
-      "label": "4m",
-      "tps": 1271.6833333333334,
-      "nonVoteTps": 1271.6833333333334,
-      "slotTimeMs": 214.28571428571428
-    },
-    {
-      "label": "3m",
-      "tps": 1557.9,
-      "nonVoteTps": 1557.9,
-      "slotTimeMs": 214.28571428571428
-    },
-    {
-      "label": "2m",
-      "tps": 1487.75,
-      "nonVoteTps": 1487.75,
+      "label": "7m",
+      "tps": 2299.35,
+      "nonVoteTps": 2299.35,
       "slotTimeMs": 218.18181818181816
     },
     {
-      "label": "1m",
-      "tps": 1397.6666666666667,
-      "nonVoteTps": 1397.6666666666667,
+      "label": "6m",
+      "tps": 2383.233333333333,
+      "nonVoteTps": 2383.233333333333,
+      "slotTimeMs": 214.28571428571428
+    },
+    {
+      "label": "5m",
+      "tps": 2363.9,
+      "nonVoteTps": 2363.9,
+      "slotTimeMs": 214.28571428571428
+    },
+    {
+      "label": "4m",
+      "tps": 2463.35,
+      "nonVoteTps": 2463.35,
       "slotTimeMs": 213.52313167259788
     },
     {
+      "label": "3m",
+      "tps": 2170.9666666666667,
+      "nonVoteTps": 2170.9666666666667,
+      "slotTimeMs": 217.3913043478261
+    },
+    {
+      "label": "2m",
+      "tps": 2290.1666666666665,
+      "nonVoteTps": 2290.1666666666665,
+      "slotTimeMs": 220.58823529411765
+    },
+    {
+      "label": "1m",
+      "tps": 2341.9333333333334,
+      "nonVoteTps": 2341.9333333333334,
+      "slotTimeMs": 217.3913043478261
+    },
+    {
       "label": "now",
-      "tps": 1460.4666666666667,
-      "nonVoteTps": 1460.4666666666667,
-      "slotTimeMs": 223.88059701492537
+      "tps": 2414.1,
+      "nonVoteTps": 2414.1,
+      "slotTimeMs": 213.52313167259788
     }
   ],
   "activityHistory": [
@@ -216,10 +216,6 @@
     }
   ],
   "tvlHistory": [
-    {
-      "date": "2026-11-27",
-      "tvl": 4674865209
-    },
     {
       "date": "2026-11-28",
       "tvl": 4660801595
@@ -338,7 +334,11 @@
     },
     {
       "date": "2026-12-27",
-      "tvl": 4077841165
+      "tvl": 4051084004
+    },
+    {
+      "date": "2026-12-28",
+      "tvl": 4022226802
     }
   ],
   "validators": [
@@ -396,7 +396,7 @@
     {
       "severity": "watch",
       "title": "Validator delinquency elevated",
-      "detail": "Observed validator delinquency is 7.7%."
+      "detail": "Observed validator delinquency is 7.8%."
     }
   ],
   "releases": [
